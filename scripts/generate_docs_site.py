@@ -418,14 +418,55 @@ def build():
     b.append('<div class="grid">')
     for label, items, href_fn in [
         ("Sources", sorted(sources), lambda u: "source-cms.html" if ".cms." in u else "source-ga4.html"),
-        ("Staging + GA4 models", sorted(k for k, n in nodes.items() if n["package_name"] == "ga4"), lambda u: "model-" + u.replace(".", "-") + ".html"),
-        ("Newsroom marts", sorted(k for k, n in nodes.items() if n["package_name"] == "newsroom_analytics"), lambda u: "model-" + u.replace(".", "-") + ".html"),
+        ("Staging", sorted(k for k, n in nodes.items() if n["package_name"] == "ga4"), lambda u: "model-" + u.replace(".", "-") + ".html"),
+        ("Marts", sorted(k for k, n in nodes.items() if n["package_name"] == "newsroom_analytics"), lambda u: "model-" + u.replace(".", "-") + ".html"),
         ("Cubes", sorted(c["name"] for c in cubes), lambda u: "cube-" + u + ".html"),
         ("Dashboard pages", DASH_PAGES, lambda u: "dash-" + u + ".html"),
     ]:
         b.append(f'<div class="card" data-search="{esc(label)}"><h3>{esc(label)} <span class="small">({len(items)})</span></h3><ul class="linklist">' +
                  "".join(f'<li><a href="{href_fn(i)}">{esc(node_label(i))}</a></li>' for i in items) + "</ul></div>")
     b.append("</div>")
+
+    # ---- data-product view: how each dashboard product is built ----
+    PRODUCT_CUBES = {
+        "Sessions & audience": ["sessions", "traffic", "events"],
+        "Content & articles": ["content", "contentTotals", "articles", "readerTypes", "pages"],
+        "Paywall & conversion funnel": ["paywall", "paywallFunnel", "paywallSessions"],
+        "Subscriptions & CRM": ["crm", "crmTotals", "subscriptions"],
+    }
+    DASH_LABEL = {
+        "overview": "Overview", "audience": "Audience", "content": "Content",
+        "paywall": "Paywall", "subscriptions": "Subscriptions",
+    }
+    def marts_for_cube(cname):
+        cbc = next(x for x in cubes if x["name"] == cname)
+        txt = str(cbc.get("sql", ""))
+        rels = []
+        for schema, tbl in re.findall(r"\b(?:FROM|JOIN)\s+(\w+)\.(\w+)", txt, re.I):
+            rels.append((schema, tbl))
+        out = []
+        for schema, tbl in rels:
+            uid = find_model_by_table(tbl) if schema == "ga4_marts" else None
+            if uid:
+                out.append(f'<a href="model-{uid.replace(".","-")}.html">{esc(tbl)}</a>')
+            elif schema == "cms":
+                out.append(f'<a href="source-cms.html">cms.{esc(tbl)}</a>')
+            elif schema == "ga4_stg":
+                out.append(f'<a href="model-model-ga4-{esc(tbl)}.html">{esc(tbl)}</a>')
+            else:
+                out.append(esc(f"{schema}.{tbl}"))
+        return sorted(set(out))
+    b.append('<h2>Data products — how the dashboard is fed</h2>')
+    b.append('<p class="lead">Each dashboard product, traced back through cubes to the marts/staging/exports that build it.</p>')
+    for prod, cns in PRODUCT_CUBES.items():
+        pages_ = sorted({q["page"] for cn in cns for q in cube_to_queries.get(cn, [])})
+        b.append(f'<div class="card" data-search="product {esc(prod)}"><h3>{esc(prod)}</h3>')
+        if pages_:
+            b.append('<p class="small">Dashboard: ' + ", ".join(f'<a href="dash-{esc(p)}.html">{esc(DASH_LABEL.get(p, p))}</a>' for p in pages_) + '</p>')
+        b.append('<table><tr><th>Cube</th><th>Built from</th></tr>')
+        for cn in cns:
+            b.append(f'<tr><td><a href="cube-{esc(cn)}.html">{esc(cn)}</a></td><td>' + (", ".join(marts_for_cube(cn)) or "—") + "</td></tr>")
+        b.append("</table></div>")
     # full lineage graph
     b.append(lineage_graph("index.html#all", upstream("model.newsroom_analytics.fct_newsroom__articles_daily") | upstream("model.newsroom_analytics.fct_newsroom__paywall_daily") | upstream("model.newsroom_analytics.fct_newsroom__traffic_sources_daily") | upstream("model.newsroom_analytics.fct_newsroom__subscription_last_touch") | set(nodes), sorted(cube_to_queries), DASH_PAGES))
     b.append('<p>Key decisions are documented on each model page (description + tests) and the metrics catalog. Stack: GA4 BigQuery export + CMS/CRM generator → Neon (Postgres) → dbt (staging <code>ga4_stg</code>, marts <code>ga4_marts</code>) → Cube.js semantic layer (Cloud Run, JWT) → Next.js dashboard (Vercel).</p>')
