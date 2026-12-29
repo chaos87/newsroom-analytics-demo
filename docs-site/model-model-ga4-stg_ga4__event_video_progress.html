@@ -1,0 +1,67 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>stg_ga4__event_video_progress · Meridian Docs</title>
+<style>
+:root{--bg:#0d1117;--panel:#161b22;--box:#1c2330;--fg:#e6edf3;--dim:#8b949e;--acc:#58a6ff;--grn:#3fb950;--yel:#d29922;--pur:#bc8cff;--red:#f85149;--line:#30363d}
+*{box-sizing:border-box}body{margin:0;font:14px/1.55 -apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--fg)}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+#sidebar{position:fixed;top:0;left:0;bottom:0;width:250px;overflow-y:auto;padding:18px 14px;border-right:1px solid var(--line);background:var(--panel)}
+.brand{font-size:15px;font-weight:700;margin-bottom:14px}
+.navsec{margin-bottom:14px}.navhead{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);margin-bottom:4px}
+.navsec a{display:block;padding:2px 6px;border-radius:6px;color:var(--fg);font-size:13px}.navsec a:hover{background:var(--box);text-decoration:none}
+#search{width:100%;padding:7px 10px;background:var(--box);border:1px solid var(--line);border-radius:8px;color:var(--fg);margin-bottom:12px;font-size:13px}
+main{margin-left:250px;padding:28px;max-width:1000px}
+h1{font-size:24px;margin:0 0 6px}h2{font-size:18px;border-bottom:1px solid var(--line);padding-bottom:5px;margin-top:34px}h3{font-size:15px;margin-top:22px}
+.lead{color:var(--dim);margin-top:0}
+pre.code{background:var(--box);border:1px solid var(--line);border-radius:10px;padding:14px;overflow-x:auto;font:12px/1.5 ui-monospace,'SF Mono',Menlo,monospace;white-space:pre-wrap}
+details{background:var(--box);border:1px solid var(--line);border-radius:10px;padding:8px 14px;margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:13px}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:var(--panel);color:var(--dim);font-weight:600}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;margin-right:4px}
+.t-stg{background:#12325a;color:#79b8ff}.t-mart{background:#133d24;color:#3fb950}.t-cube{background:#3b2464;color:#bc8cff}.t-src{background:#4a3305;color:#d29922}.t-dash{background:#4a1020;color:#ff7b9c}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.small{font-size:12px;color:var(--dim)}
+svg #wrap text{font:11px sans-serif}
+.legend span{margin-right:14px;font-size:12px}
+.layerbox{stroke:var(--line);fill:none;rx:8}
+#main-wrap{position:relative}
+mark{background:#634d1a;color:var(--fg)}
+</style></head><body>
+<div id="sidebar"><div class="brand"><a href="index.html">📊 Meridian Docs</a></div>
+<div class="navsec"><div class="navhead">Pipeline</div>
+<a href="index.html">Overview & lineage</a>
+<a href="source-cms.html">Sources — CMS (articles, users)</a>
+<a href="source-ga4.html">Sources — GA4 events</a>
+</div>
+<div class="navsec"><div class="navhead">dbt — staging</div><a href="model-model-ga4-base_ga4__events.html">base_ga4__events</a><a href="model-model-ga4-dim_ga4__client_keys.html">dim_ga4__client_keys</a><a href="model-model-ga4-dim_ga4__sessions_daily.html">dim_ga4__sessions_daily</a><a href="model-model-ga4-fct_ga4__client_keys.html">fct_ga4__client_keys</a><a href="model-model-ga4-fct_ga4__pages.html">fct_ga4__pages</a><a href="model-model-ga4-fct_ga4__sessions.html">fct_ga4__sessions</a><a href="model-model-ga4-fct_ga4__sessions_daily.html">fct_ga4__sessions_daily</a><a href="model-model-ga4-fct_ga4__user_ids.html">fct_ga4__user_ids</a><a href="model-model-ga4-stg_ga4__client_key_first_last_events.html">stg_ga4__client_key_first_last_events</a><a href="model-model-ga4-stg_ga4__client_key_first_last_pageviews.html">stg_ga4__client_key_first_last_pageviews</a><a href="model-model-ga4-stg_ga4__event_click.html">stg_ga4__event_click</a><a href="model-model-ga4-stg_ga4__event_file_download.html">stg_ga4__event_file_download</a><a href="model-model-ga4-stg_ga4__event_first_visit.html">stg_ga4__event_first_visit</a><a href="model-model-ga4-stg_ga4__event_page_view.html">stg_ga4__event_page_view</a><a href="model-model-ga4-stg_ga4__event_scroll.html">stg_ga4__event_scroll</a><a href="model-model-ga4-stg_ga4__event_search.html">stg_ga4__event_search</a><a href="model-model-ga4-stg_ga4__event_session_start.html">stg_ga4__event_session_start</a><a href="model-model-ga4-stg_ga4__event_share.html">stg_ga4__event_share</a><a href="model-model-ga4-stg_ga4__event_user_engagement.html">stg_ga4__event_user_engagement</a><a href="model-model-ga4-stg_ga4__event_video_complete.html">stg_ga4__event_video_complete</a><a href="model-model-ga4-stg_ga4__event_video_progress.html">stg_ga4__event_video_progress</a><a href="model-model-ga4-stg_ga4__event_video_start.html">stg_ga4__event_video_start</a><a href="model-model-ga4-stg_ga4__event_view_search_results.html">stg_ga4__event_view_search_results</a><a href="model-model-ga4-stg_ga4__events.html">stg_ga4__events</a><a href="model-model-ga4-stg_ga4__page_conversions.html">stg_ga4__page_conversions</a><a href="model-model-ga4-stg_ga4__page_engaged_time.html">stg_ga4__page_engaged_time</a><a href="model-model-ga4-stg_ga4__session_conversions_daily.html">stg_ga4__session_conversions_daily</a><a href="model-model-ga4-stg_ga4__sessions_traffic_sources_daily.html">stg_ga4__sessions_traffic_sources_daily</a><a href="model-model-ga4-stg_ga4__sessions_traffic_sources_last_non_direct_daily.html">stg_ga4__sessions_traffic_sources_last_non_direct_daily</a><a href="model-model-ga4-stg_ga4__user_id_mapping.html">stg_ga4__user_id_mapping</a><a href="model-model-ga4-stg_ga4__user_properties.html">stg_ga4__user_properties</a></div>
+<div class="navsec"><div class="navhead">dbt — marts</div><a href="model-model-newsroom_analytics-fct_newsroom__articles_daily.html">articles_daily</a><a href="model-model-newsroom_analytics-fct_newsroom__articles_daily_by_reader_type.html">articles_daily_by_reader_type</a><a href="model-model-newsroom_analytics-fct_newsroom__paywall_daily.html">paywall_daily</a><a href="model-model-newsroom_analytics-fct_newsroom__paywall_sessions_daily.html">paywall_sessions_daily</a><a href="model-model-newsroom_analytics-fct_newsroom__subscription_last_touch.html">subscription_last_touch</a><a href="model-model-newsroom_analytics-fct_newsroom__traffic_sources_daily.html">traffic_sources_daily</a><a href="model-model-newsroom_analytics-stg_newsroom__event_bookmark.html">event_bookmark</a><a href="model-model-newsroom_analytics-stg_newsroom__event_comment.html">event_comment</a><a href="model-model-newsroom_analytics-stg_newsroom__event_newsletter_signup.html">event_newsletter_signup</a><a href="model-model-newsroom_analytics-stg_newsroom__event_paywall_click.html">event_paywall_click</a><a href="model-model-newsroom_analytics-stg_newsroom__event_paywall_impression.html">event_paywall_impression</a></div>
+<div class="navsec"><div class="navhead">Cube cubes</div><a href="cube-articles.html">articles</a><a href="cube-content.html">content</a><a href="cube-contentTotals.html">contentTotals</a><a href="cube-crm.html">crm</a><a href="cube-crmTotals.html">crmTotals</a><a href="cube-events.html">events</a><a href="cube-pages.html">pages</a><a href="cube-paywall.html">paywall</a><a href="cube-paywallFunnel.html">paywallFunnel</a><a href="cube-paywallSessions.html">paywallSessions</a><a href="cube-readerTypes.html">readerTypes</a><a href="cube-sessions.html">sessions</a><a href="cube-subscriptions.html">subscriptions</a><a href="cube-traffic.html">traffic</a></div>
+<div class="navsec"><div class="navhead">Dashboard</div><a href="dash-overview.html">overview</a><a href="dash-audience.html">audience</a><a href="dash-content.html">content</a><a href="dash-paywall.html">paywall</a><a href="dash-subscriptions.html">subscriptions</a></div>
+<div class="navsec"><div class="navhead">Reference</div>
+<a href="metrics.html">Metrics catalog (METRICS.md)</a></div></div>
+<main><input id="search" placeholder="🔍 Search this page…" oninput="filterPage(this.value)">
+<h1><span class="tag t-stg">STAGING</span> <code>stg_ga4__event_video_progress</code></h1><p class="lead"><i>(no description)</i></p><p class="small">Relation: <code>&quot;neondb&quot;.&quot;ga4_stg&quot;.&quot;stg_ga4__event_video_progress&quot;</code> · materialization: <code>view</code> · file: <code>models/staging/events/stg_ga4__event_video_progress.sql</code></p><div class="card"><b>Lineage</b><div class="legend" style="margin:6px 0"><span class="tag t-src">Sources</span><span class="tag t-stg">Staging (ga4 project)</span><span class="tag t-mart">Marts (newsroom project)</span><span class="tag t-cube">Cube cubes</span><span class="tag t-dash">Dashboard</span></div><svg viewBox="0 0 1334 184" style="width:100%;max-width:1334px"><path d="M266,75 C286,75 292,75 312,75" stroke="#3a4350" fill="none" stroke-width="1" opacity="0.7"/><path d="M266,75 C286,75 292,117 312,117" stroke="#3a4350" fill="none" stroke-width="1" opacity="0.7"/><text x="16" y="34" fill="#8b949e" font-size="11">Sources</text><a href="source-ga4.html" data-search="lineage ga4.events"><rect x="16" y="60" width="250" height="30" rx="8" fill="#1c2330" stroke="#30363d"/><text x="141" y="79" fill="#e6edf3" text-anchor="middle" font-size="12">ga4.events</text></a><text x="312" y="34" fill="#8b949e" font-size="11">Staging (ga4 project)</text><a href="model-model-ga4-base_ga4__events.html" data-search="lineage base_ga4__events"><rect x="312" y="60" width="382" height="30" rx="8" fill="#1c2330" stroke="#30363d"/><text x="503" y="79" fill="#e6edf3" text-anchor="middle" font-size="12">base_ga4__events</text></a><a href="model-model-ga4-stg_ga4__events.html" data-search="lineage stg_ga4__events"><rect x="312" y="102" width="382" height="30" rx="8" fill="#1c2330" stroke="#30363d"/><text x="503" y="121" fill="#e6edf3" text-anchor="middle" font-size="12">stg_ga4__events</text></a><text x="740" y="34" fill="#8b949e" font-size="11">Marts (newsroom project)</text><text x="948" y="34" fill="#8b949e" font-size="11">Cube cubes</text><text x="1156" y="34" fill="#8b949e" font-size="11">Dashboard</text></svg></div><h2>Upstream</h2><ul><li><a href="model-model-ga4-base_ga4__events.html">base_ga4__events</a></li><li><a href="model-model-ga4-stg_ga4__events.html">stg_ga4__events</a></li><li>🔗 source: <a href="source-ga4.html">ga4.events</a></li></ul><h2>Compiled SQL</h2><pre class="code">-- Port addition: video_progress fires at the 25%, 50% and 75% playback
+-- thresholds (GA4 enhanced measurement). Upstream only ships
+-- video_start / video_complete.
+ with video_progress_with_params as (
+   select *,
+      {{ ga4.unnest_key(&#x27;event_params&#x27;, &#x27;video_current_time&#x27;, &#x27;int_value&#x27;) }},
+      {{ ga4.unnest_key(&#x27;event_params&#x27;, &#x27;video_duration&#x27;, &#x27;int_value&#x27;) }},
+      {{ ga4.unnest_key(&#x27;event_params&#x27;, &#x27;video_percent&#x27;, &#x27;int_value&#x27;) }},
+      {{ ga4.unnest_key(&#x27;event_params&#x27;, &#x27;video_url&#x27;) }},
+      {{ ga4.unnest_key(&#x27;event_params&#x27;, &#x27;video_provider&#x27;) }},
+      {{ ga4.unnest_key(&#x27;event_params&#x27;, &#x27;video_title&#x27;) }},
+      {{ ga4.unnest_key(&#x27;event_params&#x27;, &#x27;visible&#x27;) }}
+ from {{ref(&#x27;stg_ga4__events&#x27;)}}
+ where event_name = &#x27;video_progress&#x27;
+)
+
+select * from video_progress_with_params</pre>
+<footer class="small" style="margin-top:40px">Generated 2026-12-29 · regenerate with <code>python3 scripts/generate_docs_site.py</code> · <a href="https://github.com/chaos87/newsroom-analytics-demo">repo</a></footer>
+</main>
+<script>
+function filterPage(q){q=q.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{
+  const t=(el.dataset.search||el.textContent).toLowerCase();
+  el.style.display=!q||t.includes(q)?'':'none';});}
+</script></body></html>

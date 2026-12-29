@@ -1,0 +1,196 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>articles · Meridian Docs</title>
+<style>
+:root{--bg:#0d1117;--panel:#161b22;--box:#1c2330;--fg:#e6edf3;--dim:#8b949e;--acc:#58a6ff;--grn:#3fb950;--yel:#d29922;--pur:#bc8cff;--red:#f85149;--line:#30363d}
+*{box-sizing:border-box}body{margin:0;font:14px/1.55 -apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--fg)}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+#sidebar{position:fixed;top:0;left:0;bottom:0;width:250px;overflow-y:auto;padding:18px 14px;border-right:1px solid var(--line);background:var(--panel)}
+.brand{font-size:15px;font-weight:700;margin-bottom:14px}
+.navsec{margin-bottom:14px}.navhead{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);margin-bottom:4px}
+.navsec a{display:block;padding:2px 6px;border-radius:6px;color:var(--fg);font-size:13px}.navsec a:hover{background:var(--box);text-decoration:none}
+#search{width:100%;padding:7px 10px;background:var(--box);border:1px solid var(--line);border-radius:8px;color:var(--fg);margin-bottom:12px;font-size:13px}
+main{margin-left:250px;padding:28px;max-width:1000px}
+h1{font-size:24px;margin:0 0 6px}h2{font-size:18px;border-bottom:1px solid var(--line);padding-bottom:5px;margin-top:34px}h3{font-size:15px;margin-top:22px}
+.lead{color:var(--dim);margin-top:0}
+pre.code{background:var(--box);border:1px solid var(--line);border-radius:10px;padding:14px;overflow-x:auto;font:12px/1.5 ui-monospace,'SF Mono',Menlo,monospace;white-space:pre-wrap}
+details{background:var(--box);border:1px solid var(--line);border-radius:10px;padding:8px 14px;margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:13px}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:var(--panel);color:var(--dim);font-weight:600}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;margin-right:4px}
+.t-stg{background:#12325a;color:#79b8ff}.t-mart{background:#133d24;color:#3fb950}.t-cube{background:#3b2464;color:#bc8cff}.t-src{background:#4a3305;color:#d29922}.t-dash{background:#4a1020;color:#ff7b9c}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.small{font-size:12px;color:var(--dim)}
+svg #wrap text{font:11px sans-serif}
+.legend span{margin-right:14px;font-size:12px}
+.layerbox{stroke:var(--line);fill:none;rx:8}
+#main-wrap{position:relative}
+mark{background:#634d1a;color:var(--fg)}
+</style></head><body>
+<div id="sidebar"><div class="brand"><a href="index.html">📊 Meridian Docs</a></div>
+<div class="navsec"><div class="navhead">Pipeline</div>
+<a href="index.html">Overview & lineage</a>
+<a href="source-cms.html">Sources — CMS (articles, users)</a>
+<a href="source-ga4.html">Sources — GA4 events</a>
+</div>
+<div class="navsec"><div class="navhead">dbt — staging</div><a href="model-model-ga4-base_ga4__events.html">base_ga4__events</a><a href="model-model-ga4-dim_ga4__client_keys.html">dim_ga4__client_keys</a><a href="model-model-ga4-dim_ga4__sessions_daily.html">dim_ga4__sessions_daily</a><a href="model-model-ga4-fct_ga4__client_keys.html">fct_ga4__client_keys</a><a href="model-model-ga4-fct_ga4__pages.html">fct_ga4__pages</a><a href="model-model-ga4-fct_ga4__sessions.html">fct_ga4__sessions</a><a href="model-model-ga4-fct_ga4__sessions_daily.html">fct_ga4__sessions_daily</a><a href="model-model-ga4-fct_ga4__user_ids.html">fct_ga4__user_ids</a><a href="model-model-ga4-stg_ga4__client_key_first_last_events.html">stg_ga4__client_key_first_last_events</a><a href="model-model-ga4-stg_ga4__client_key_first_last_pageviews.html">stg_ga4__client_key_first_last_pageviews</a><a href="model-model-ga4-stg_ga4__event_click.html">stg_ga4__event_click</a><a href="model-model-ga4-stg_ga4__event_file_download.html">stg_ga4__event_file_download</a><a href="model-model-ga4-stg_ga4__event_first_visit.html">stg_ga4__event_first_visit</a><a href="model-model-ga4-stg_ga4__event_page_view.html">stg_ga4__event_page_view</a><a href="model-model-ga4-stg_ga4__event_scroll.html">stg_ga4__event_scroll</a><a href="model-model-ga4-stg_ga4__event_search.html">stg_ga4__event_search</a><a href="model-model-ga4-stg_ga4__event_session_start.html">stg_ga4__event_session_start</a><a href="model-model-ga4-stg_ga4__event_share.html">stg_ga4__event_share</a><a href="model-model-ga4-stg_ga4__event_user_engagement.html">stg_ga4__event_user_engagement</a><a href="model-model-ga4-stg_ga4__event_video_complete.html">stg_ga4__event_video_complete</a><a href="model-model-ga4-stg_ga4__event_video_progress.html">stg_ga4__event_video_progress</a><a href="model-model-ga4-stg_ga4__event_video_start.html">stg_ga4__event_video_start</a><a href="model-model-ga4-stg_ga4__event_view_search_results.html">stg_ga4__event_view_search_results</a><a href="model-model-ga4-stg_ga4__events.html">stg_ga4__events</a><a href="model-model-ga4-stg_ga4__page_conversions.html">stg_ga4__page_conversions</a><a href="model-model-ga4-stg_ga4__page_engaged_time.html">stg_ga4__page_engaged_time</a><a href="model-model-ga4-stg_ga4__session_conversions_daily.html">stg_ga4__session_conversions_daily</a><a href="model-model-ga4-stg_ga4__sessions_traffic_sources_daily.html">stg_ga4__sessions_traffic_sources_daily</a><a href="model-model-ga4-stg_ga4__sessions_traffic_sources_last_non_direct_daily.html">stg_ga4__sessions_traffic_sources_last_non_direct_daily</a><a href="model-model-ga4-stg_ga4__user_id_mapping.html">stg_ga4__user_id_mapping</a><a href="model-model-ga4-stg_ga4__user_properties.html">stg_ga4__user_properties</a></div>
+<div class="navsec"><div class="navhead">dbt — marts</div><a href="model-model-newsroom_analytics-fct_newsroom__articles_daily.html">articles_daily</a><a href="model-model-newsroom_analytics-fct_newsroom__articles_daily_by_reader_type.html">articles_daily_by_reader_type</a><a href="model-model-newsroom_analytics-fct_newsroom__paywall_daily.html">paywall_daily</a><a href="model-model-newsroom_analytics-fct_newsroom__paywall_sessions_daily.html">paywall_sessions_daily</a><a href="model-model-newsroom_analytics-fct_newsroom__subscription_last_touch.html">subscription_last_touch</a><a href="model-model-newsroom_analytics-fct_newsroom__traffic_sources_daily.html">traffic_sources_daily</a><a href="model-model-newsroom_analytics-stg_newsroom__event_bookmark.html">event_bookmark</a><a href="model-model-newsroom_analytics-stg_newsroom__event_comment.html">event_comment</a><a href="model-model-newsroom_analytics-stg_newsroom__event_newsletter_signup.html">event_newsletter_signup</a><a href="model-model-newsroom_analytics-stg_newsroom__event_paywall_click.html">event_paywall_click</a><a href="model-model-newsroom_analytics-stg_newsroom__event_paywall_impression.html">event_paywall_impression</a></div>
+<div class="navsec"><div class="navhead">Cube cubes</div><a href="cube-articles.html">articles</a><a href="cube-content.html">content</a><a href="cube-contentTotals.html">contentTotals</a><a href="cube-crm.html">crm</a><a href="cube-crmTotals.html">crmTotals</a><a href="cube-events.html">events</a><a href="cube-pages.html">pages</a><a href="cube-paywall.html">paywall</a><a href="cube-paywallFunnel.html">paywallFunnel</a><a href="cube-paywallSessions.html">paywallSessions</a><a href="cube-readerTypes.html">readerTypes</a><a href="cube-sessions.html">sessions</a><a href="cube-subscriptions.html">subscriptions</a><a href="cube-traffic.html">traffic</a></div>
+<div class="navsec"><div class="navhead">Dashboard</div><a href="dash-overview.html">overview</a><a href="dash-audience.html">audience</a><a href="dash-content.html">content</a><a href="dash-paywall.html">paywall</a><a href="dash-subscriptions.html">subscriptions</a></div>
+<div class="navsec"><div class="navhead">Reference</div>
+<a href="metrics.html">Metrics catalog (METRICS.md)</a></div></div>
+<main><input id="search" placeholder="🔍 Search this page…" oninput="filterPage(this.value)">
+<h1><span class="tag t-cube">CUBE</span> <code>articles</code></h1><p class="lead">Article Performance — Daily article performance (fct_newsroom__articles_daily) — GA4 pageviews and engagement per article joined to the CMS export (title, section, author, word count, publication date).</p><h2>Source dbt relation</h2><p><a href="model-model-newsroom_analytics-fct_newsroom__articles_daily.html">fct_newsroom__articles_daily</a></p><h2>Base SQL (cube definition)</h2><pre class="code">SELECT
+  event_date_dt AS event_date,
+  article_id,
+  title,
+  section,
+  author,
+  published_at,
+  word_count,
+  is_breaking,
+  has_video,
+  page_views,
+  distinct_client_keys,
+  new_client_keys,
+  entrances,
+  scroll_events,
+  avg_scroll_percent,
+  share_events,
+  bookmark_events,
+  comment_events,
+  video_starts,
+  video_completes,
+  engagement_time_msec,
+  newsletter_signups
+FROM ga4_marts.fct_newsroom__articles_daily</pre><h2>Measures</h2><table><tr><th>Name</th><th>Type</th><th>SQL</th><th>Title</th></tr><tr><td><code>articlePageviews</code></td><td>sum</td><td><code>page_views</code></td><td>Article Pageviews</td></tr><tr><td><code>readers</code></td><td>sum</td><td><code>distinct_client_keys</code></td><td>Readers</td></tr><tr><td><code>newReaders</code></td><td>sum</td><td><code>new_client_keys</code></td><td>New Readers</td></tr><tr><td><code>entrances</code></td><td>sum</td><td><code>entrances</code></td><td>Entrances</td></tr><tr><td><code>scrollEvents</code></td><td>sum</td><td><code>scroll_events</code></td><td>Scroll Events</td></tr><tr><td><code>avgScrollPercent</code></td><td>avg</td><td><code>avg_scroll_percent</code></td><td>Avg Scroll Percent</td></tr><tr><td><code>shares</code></td><td>sum</td><td><code>share_events</code></td><td>Shares</td></tr><tr><td><code>bookmarks</code></td><td>sum</td><td><code>bookmark_events</code></td><td>Bookmarks</td></tr><tr><td><code>comments</code></td><td>sum</td><td><code>comment_events</code></td><td>Comments</td></tr><tr><td><code>videoStarts</code></td><td>sum</td><td><code>video_starts</code></td><td>Video Starts</td></tr><tr><td><code>videoCompletes</code></td><td>sum</td><td><code>video_completes</code></td><td>Video Completes</td></tr><tr><td><code>engagedTime</code></td><td>sum</td><td><code>engagement_time_msec / 1000.0</code></td><td>Engaged Time (sec)</td></tr><tr><td><code>newsletterSignups</code></td><td>sum</td><td><code>newsletter_signups</code></td><td>Newsletter Signups</td></tr></table><h2>Dimensions</h2><table><tr><th>Name</th><th>SQL</th><th>Title</th></tr><tr><td><code>articleId</code></td><td><code>article_id</code></td><td>Article ID</td></tr><tr><td><code>title</code></td><td><code>title</code></td><td>Title</td></tr><tr><td><code>section</code></td><td><code>section</code></td><td>Section</td></tr><tr><td><code>author</code></td><td><code>author</code></td><td>Author</td></tr><tr><td><code>wordCount</code></td><td><code>word_count</code></td><td>Word Count</td></tr><tr><td><code>publicationDate</code></td><td><code>published_at</code></td><td>Publication Date</td></tr><tr><td><code>eventDate</code></td><td><code>event_date</code></td><td>Event Date</td></tr><tr><td><code>isBreaking</code></td><td><code>is_breaking</code></td><td>Breaking News</td></tr><tr><td><code>hasVideo</code></td><td><code>has_video</code></td><td>Has Video</td></tr></table><h2>Schema (full YAML)</h2><details><summary>articles.yml</summary><pre class="code">cubes:
+  - name: articles
+    title: Article Performance
+    description: &gt;
+      Daily article performance (fct_newsroom__articles_daily) — GA4 pageviews
+      and engagement per article joined to the CMS export (title, section,
+      author, word count, publication date).
+    sql: &gt;
+      SELECT
+        event_date_dt AS event_date,
+        article_id,
+        title,
+        section,
+        author,
+        published_at,
+        word_count,
+        is_breaking,
+        has_video,
+        page_views,
+        distinct_client_keys,
+        new_client_keys,
+        entrances,
+        scroll_events,
+        avg_scroll_percent,
+        share_events,
+        bookmark_events,
+        comment_events,
+        video_starts,
+        video_completes,
+        engagement_time_msec,
+        newsletter_signups
+      FROM ga4_marts.fct_newsroom__articles_daily
+    measures:
+      - name: articlePageviews
+        type: sum
+        sql: page_views
+        title: Article Pageviews
+      - name: readers
+        type: sum
+        sql: distinct_client_keys
+        title: Readers
+        description: Sum of per-day distinct readers — deduplicates within a day only.
+      - name: newReaders
+        type: sum
+        sql: new_client_keys
+        title: New Readers
+      - name: entrances
+        type: sum
+        sql: entrances
+        title: Entrances
+      - name: scrollEvents
+        type: sum
+        sql: scroll_events
+        title: Scroll Events
+      - name: avgScrollPercent
+        type: avg
+        sql: avg_scroll_percent
+        title: Avg Scroll Percent
+      - name: shares
+        type: sum
+        sql: share_events
+        title: Shares
+      - name: bookmarks
+        type: sum
+        sql: bookmark_events
+        title: Bookmarks
+      - name: comments
+        type: sum
+        sql: comment_events
+        title: Comments
+      - name: videoStarts
+        type: sum
+        sql: video_starts
+        title: Video Starts
+      - name: videoCompletes
+        type: sum
+        sql: video_completes
+        title: Video Completes
+      - name: engagedTime
+        type: sum
+        sql: &quot;engagement_time_msec / 1000.0&quot;
+        title: Engaged Time (sec)
+      - name: newsletterSignups
+        type: sum
+        sql: newsletter_signups
+        title: Newsletter Signups
+    dimensions:
+      - name: articleId
+        sql: article_id
+        type: number
+        title: Article ID
+      - name: title
+        sql: title
+        type: string
+        title: Title
+      - name: section
+        sql: section
+        type: string
+        title: Section
+      - name: author
+        sql: author
+        type: string
+        title: Author
+      - name: wordCount
+        sql: word_count
+        type: number
+        title: Word Count
+      - name: publicationDate
+        sql: published_at
+        type: time
+        title: Publication Date
+      - name: eventDate
+        sql: event_date
+        type: time
+        title: Event Date
+      - name: isBreaking
+        sql: is_breaking
+        type: boolean
+        title: Breaking News
+      - name: hasVideo
+        sql: has_video
+        type: boolean
+        title: Has Video</pre></details><h2>Dashboard queries using this cube</h2><ul><li><a href="dash-content.html#q-query">content › query</a></li><li><a href="dash-content.html#q-inventoryQ">content › inventoryQ</a></li><li><a href="dash-content.html#q-bySectionQ">content › bySectionQ</a></li><li><a href="dash-content.html#q-readersQ">content › readersQ</a></li></ul>
+<footer class="small" style="margin-top:40px">Generated 2026-12-29 · regenerate with <code>python3 scripts/generate_docs_site.py</code> · <a href="https://github.com/chaos87/newsroom-analytics-demo">repo</a></footer>
+</main>
+<script>
+function filterPage(q){q=q.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{
+  const t=(el.dataset.search||el.textContent).toLowerCase();
+  el.style.display=!q||t.includes(q)?'':'none';});}
+</script></body></html>

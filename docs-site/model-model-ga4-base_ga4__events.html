@@ -1,0 +1,128 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>base_ga4__events · Meridian Docs</title>
+<style>
+:root{--bg:#0d1117;--panel:#161b22;--box:#1c2330;--fg:#e6edf3;--dim:#8b949e;--acc:#58a6ff;--grn:#3fb950;--yel:#d29922;--pur:#bc8cff;--red:#f85149;--line:#30363d}
+*{box-sizing:border-box}body{margin:0;font:14px/1.55 -apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--fg)}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+#sidebar{position:fixed;top:0;left:0;bottom:0;width:250px;overflow-y:auto;padding:18px 14px;border-right:1px solid var(--line);background:var(--panel)}
+.brand{font-size:15px;font-weight:700;margin-bottom:14px}
+.navsec{margin-bottom:14px}.navhead{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);margin-bottom:4px}
+.navsec a{display:block;padding:2px 6px;border-radius:6px;color:var(--fg);font-size:13px}.navsec a:hover{background:var(--box);text-decoration:none}
+#search{width:100%;padding:7px 10px;background:var(--box);border:1px solid var(--line);border-radius:8px;color:var(--fg);margin-bottom:12px;font-size:13px}
+main{margin-left:250px;padding:28px;max-width:1000px}
+h1{font-size:24px;margin:0 0 6px}h2{font-size:18px;border-bottom:1px solid var(--line);padding-bottom:5px;margin-top:34px}h3{font-size:15px;margin-top:22px}
+.lead{color:var(--dim);margin-top:0}
+pre.code{background:var(--box);border:1px solid var(--line);border-radius:10px;padding:14px;overflow-x:auto;font:12px/1.5 ui-monospace,'SF Mono',Menlo,monospace;white-space:pre-wrap}
+details{background:var(--box);border:1px solid var(--line);border-radius:10px;padding:8px 14px;margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:13px}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:var(--panel);color:var(--dim);font-weight:600}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;margin-right:4px}
+.t-stg{background:#12325a;color:#79b8ff}.t-mart{background:#133d24;color:#3fb950}.t-cube{background:#3b2464;color:#bc8cff}.t-src{background:#4a3305;color:#d29922}.t-dash{background:#4a1020;color:#ff7b9c}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.small{font-size:12px;color:var(--dim)}
+svg #wrap text{font:11px sans-serif}
+.legend span{margin-right:14px;font-size:12px}
+.layerbox{stroke:var(--line);fill:none;rx:8}
+#main-wrap{position:relative}
+mark{background:#634d1a;color:var(--fg)}
+</style></head><body>
+<div id="sidebar"><div class="brand"><a href="index.html">📊 Meridian Docs</a></div>
+<div class="navsec"><div class="navhead">Pipeline</div>
+<a href="index.html">Overview & lineage</a>
+<a href="source-cms.html">Sources — CMS (articles, users)</a>
+<a href="source-ga4.html">Sources — GA4 events</a>
+</div>
+<div class="navsec"><div class="navhead">dbt — staging</div><a href="model-model-ga4-base_ga4__events.html">base_ga4__events</a><a href="model-model-ga4-dim_ga4__client_keys.html">dim_ga4__client_keys</a><a href="model-model-ga4-dim_ga4__sessions_daily.html">dim_ga4__sessions_daily</a><a href="model-model-ga4-fct_ga4__client_keys.html">fct_ga4__client_keys</a><a href="model-model-ga4-fct_ga4__pages.html">fct_ga4__pages</a><a href="model-model-ga4-fct_ga4__sessions.html">fct_ga4__sessions</a><a href="model-model-ga4-fct_ga4__sessions_daily.html">fct_ga4__sessions_daily</a><a href="model-model-ga4-fct_ga4__user_ids.html">fct_ga4__user_ids</a><a href="model-model-ga4-stg_ga4__client_key_first_last_events.html">stg_ga4__client_key_first_last_events</a><a href="model-model-ga4-stg_ga4__client_key_first_last_pageviews.html">stg_ga4__client_key_first_last_pageviews</a><a href="model-model-ga4-stg_ga4__event_click.html">stg_ga4__event_click</a><a href="model-model-ga4-stg_ga4__event_file_download.html">stg_ga4__event_file_download</a><a href="model-model-ga4-stg_ga4__event_first_visit.html">stg_ga4__event_first_visit</a><a href="model-model-ga4-stg_ga4__event_page_view.html">stg_ga4__event_page_view</a><a href="model-model-ga4-stg_ga4__event_scroll.html">stg_ga4__event_scroll</a><a href="model-model-ga4-stg_ga4__event_search.html">stg_ga4__event_search</a><a href="model-model-ga4-stg_ga4__event_session_start.html">stg_ga4__event_session_start</a><a href="model-model-ga4-stg_ga4__event_share.html">stg_ga4__event_share</a><a href="model-model-ga4-stg_ga4__event_user_engagement.html">stg_ga4__event_user_engagement</a><a href="model-model-ga4-stg_ga4__event_video_complete.html">stg_ga4__event_video_complete</a><a href="model-model-ga4-stg_ga4__event_video_progress.html">stg_ga4__event_video_progress</a><a href="model-model-ga4-stg_ga4__event_video_start.html">stg_ga4__event_video_start</a><a href="model-model-ga4-stg_ga4__event_view_search_results.html">stg_ga4__event_view_search_results</a><a href="model-model-ga4-stg_ga4__events.html">stg_ga4__events</a><a href="model-model-ga4-stg_ga4__page_conversions.html">stg_ga4__page_conversions</a><a href="model-model-ga4-stg_ga4__page_engaged_time.html">stg_ga4__page_engaged_time</a><a href="model-model-ga4-stg_ga4__session_conversions_daily.html">stg_ga4__session_conversions_daily</a><a href="model-model-ga4-stg_ga4__sessions_traffic_sources_daily.html">stg_ga4__sessions_traffic_sources_daily</a><a href="model-model-ga4-stg_ga4__sessions_traffic_sources_last_non_direct_daily.html">stg_ga4__sessions_traffic_sources_last_non_direct_daily</a><a href="model-model-ga4-stg_ga4__user_id_mapping.html">stg_ga4__user_id_mapping</a><a href="model-model-ga4-stg_ga4__user_properties.html">stg_ga4__user_properties</a></div>
+<div class="navsec"><div class="navhead">dbt — marts</div><a href="model-model-newsroom_analytics-fct_newsroom__articles_daily.html">articles_daily</a><a href="model-model-newsroom_analytics-fct_newsroom__articles_daily_by_reader_type.html">articles_daily_by_reader_type</a><a href="model-model-newsroom_analytics-fct_newsroom__paywall_daily.html">paywall_daily</a><a href="model-model-newsroom_analytics-fct_newsroom__paywall_sessions_daily.html">paywall_sessions_daily</a><a href="model-model-newsroom_analytics-fct_newsroom__subscription_last_touch.html">subscription_last_touch</a><a href="model-model-newsroom_analytics-fct_newsroom__traffic_sources_daily.html">traffic_sources_daily</a><a href="model-model-newsroom_analytics-stg_newsroom__event_bookmark.html">event_bookmark</a><a href="model-model-newsroom_analytics-stg_newsroom__event_comment.html">event_comment</a><a href="model-model-newsroom_analytics-stg_newsroom__event_newsletter_signup.html">event_newsletter_signup</a><a href="model-model-newsroom_analytics-stg_newsroom__event_paywall_click.html">event_paywall_click</a><a href="model-model-newsroom_analytics-stg_newsroom__event_paywall_impression.html">event_paywall_impression</a></div>
+<div class="navsec"><div class="navhead">Cube cubes</div><a href="cube-articles.html">articles</a><a href="cube-content.html">content</a><a href="cube-contentTotals.html">contentTotals</a><a href="cube-crm.html">crm</a><a href="cube-crmTotals.html">crmTotals</a><a href="cube-events.html">events</a><a href="cube-pages.html">pages</a><a href="cube-paywall.html">paywall</a><a href="cube-paywallFunnel.html">paywallFunnel</a><a href="cube-paywallSessions.html">paywallSessions</a><a href="cube-readerTypes.html">readerTypes</a><a href="cube-sessions.html">sessions</a><a href="cube-subscriptions.html">subscriptions</a><a href="cube-traffic.html">traffic</a></div>
+<div class="navsec"><div class="navhead">Dashboard</div><a href="dash-overview.html">overview</a><a href="dash-audience.html">audience</a><a href="dash-content.html">content</a><a href="dash-paywall.html">paywall</a><a href="dash-subscriptions.html">subscriptions</a></div>
+<div class="navsec"><div class="navhead">Reference</div>
+<a href="metrics.html">Metrics catalog (METRICS.md)</a></div></div>
+<main><input id="search" placeholder="🔍 Search this page…" oninput="filterPage(this.value)">
+<h1><span class="tag t-stg">STAGING</span> <code>base_ga4__events</code></h1><p class="lead">Base events model that pulls all fields from raw data. Resulting table is partitioned on event_date_dt which  is useful in that BQ queries can be cached against this table, but not against wildcard searches from the original sharded tables.  This model handles some light transformation and renaming beyond the base events model.  Events are deduped by looking for duplicate event and event parameter payloads.  More documentation here: https://support.google.com/analytics/answer/7029846
+</p><p class="small">Relation: <code>&quot;neondb&quot;.&quot;ga4_stg&quot;.&quot;base_ga4__events&quot;</code> · materialization: <code>view</code> · file: <code>models/staging/base/base_ga4__events.sql</code></p><h2>Columns & tests</h2><table><tr><th>Column</th><th>Description</th><th>Tests</th></tr><tr><td><code>event_date_dt</code></td><td>Date of the event converted to Date type. Time zone is the time zone configured in the GA4 property.</td><td></td></tr><tr><td><code>event_timestamp</code></td><td>Timestamp (in microseconds) indicating when the event&#x27;s batch was received (as opposed to when the event actually occurred).   Time zone is technically UTC, but in a practical sense it is set to the time zone configured in the GA4 property. 
+</td><td></td></tr><tr><td><code>user_campaign</code></td><td>Contains the initial campaign name that brought the user to the property. This has been renamed from traffic_source.name. From Google&#x27;s documentation: Name of the marketing campaign that first acquired the user. This field is not populated in intraday tables. Note: traffic_source attribution is based on cross-channel last click. The traffic_source values do not change if the user interacts with subsequent campaigns after installation. https://support.google.com/analytics/answer/7029846?hl=en#zippy=%2Ctraffic-source
+</td><td></td></tr><tr><td><code>user_medium</code></td><td>Contains the initial medium that brought the user to the property. This has been renamed from traffic_source.medium.</td><td></td></tr><tr><td><code>user_source</code></td><td>Contains the initial source that brought the user to the property. This has been renamed from traffic_source.source.</td><td></td></tr><tr><td><code>session_id</code></td><td>Unique identifier for the user&#x27;s session. This is not guaranteed unique across users. Renamed from ga_session_id</td><td></td></tr><tr><td><code>event_campaign</code></td><td>Contain&#x27;s the campaign associated with the event (typically derived from utm_campaign)</td><td></td></tr><tr><td><code>event_source</code></td><td>Contain&#x27;s the source associated with the event (typically derived from utm_source)</td><td></td></tr><tr><td><code>event_medium</code></td><td>Contain&#x27;s the campaign associated with the event (typically derived from utm_medium)</td><td></td></tr><tr><td><code>event_content</code></td><td>Contain&#x27;s the campaign associated with the event (typically derived from utm_content)</td><td></td></tr><tr><td><code>event_term</code></td><td>Contain&#x27;s the campaign associated with the event (typically derived from utm_term)</td><td></td></tr><tr><td><code>stream_id</code></td><td>The numeric ID of the data stream from which the event originated.</td><td></td></tr><tr><td><code>platform</code></td><td>The data stream platform (Web, IOS or Android) from which the event originated.</td><td></td></tr><tr><td><code>privacy_info_analytics_storage</code></td><td>Whether Analytics storage is enabled for the user. Possible values are Yes, No, Unset</td><td></td></tr><tr><td><code>privacy_info_ads_storage</code></td><td>Whether ad targeting is enabled for a user. Possible values are Yes, No, Unset</td><td></td></tr></table><div class="card"><b>Lineage</b><div class="legend" style="margin:6px 0"><span class="tag t-src">Sources</span><span class="tag t-stg">Staging (ga4 project)</span><span class="tag t-mart">Marts (newsroom project)</span><span class="tag t-cube">Cube cubes</span><span class="tag t-dash">Dashboard</span></div><svg viewBox="0 0 1114 142" style="width:100%;max-width:1114px"><text x="16" y="34" fill="#8b949e" font-size="11">Sources</text><a href="source-ga4.html" data-search="lineage ga4.events"><rect x="16" y="60" width="250" height="30" rx="8" fill="#1c2330" stroke="#30363d"/><text x="141" y="79" fill="#e6edf3" text-anchor="middle" font-size="12">ga4.events</text></a><text x="312" y="34" fill="#8b949e" font-size="11">Staging (ga4 project)</text><text x="520" y="34" fill="#8b949e" font-size="11">Marts (newsroom project)</text><text x="728" y="34" fill="#8b949e" font-size="11">Cube cubes</text><text x="936" y="34" fill="#8b949e" font-size="11">Dashboard</text></svg></div><h2>Upstream</h2><ul><li>🔗 source: <a href="source-ga4.html">ga4.events</a></li></ul><h2>Downstream dbt models</h2><ul><li><a href="model-model-ga4-dim_ga4__client_keys.html">dim_ga4__client_keys</a></li><li><a href="model-model-ga4-dim_ga4__sessions_daily.html">dim_ga4__sessions_daily</a></li><li><a href="model-model-ga4-fct_ga4__client_keys.html">fct_ga4__client_keys</a></li><li><a href="model-model-ga4-fct_ga4__pages.html">fct_ga4__pages</a></li><li><a href="model-model-ga4-fct_ga4__sessions.html">fct_ga4__sessions</a></li><li><a href="model-model-ga4-fct_ga4__sessions_daily.html">fct_ga4__sessions_daily</a></li><li><a href="model-model-ga4-fct_ga4__user_ids.html">fct_ga4__user_ids</a></li><li><a href="model-model-ga4-stg_ga4__client_key_first_last_events.html">stg_ga4__client_key_first_last_events</a></li><li><a href="model-model-ga4-stg_ga4__client_key_first_last_pageviews.html">stg_ga4__client_key_first_last_pageviews</a></li><li><a href="model-model-ga4-stg_ga4__event_click.html">stg_ga4__event_click</a></li><li><a href="model-model-ga4-stg_ga4__event_file_download.html">stg_ga4__event_file_download</a></li><li><a href="model-model-ga4-stg_ga4__event_first_visit.html">stg_ga4__event_first_visit</a></li><li><a href="model-model-ga4-stg_ga4__event_page_view.html">stg_ga4__event_page_view</a></li><li><a href="model-model-ga4-stg_ga4__event_scroll.html">stg_ga4__event_scroll</a></li><li><a href="model-model-ga4-stg_ga4__event_search.html">stg_ga4__event_search</a></li><li><a href="model-model-ga4-stg_ga4__event_session_start.html">stg_ga4__event_session_start</a></li><li><a href="model-model-ga4-stg_ga4__event_share.html">stg_ga4__event_share</a></li><li><a href="model-model-ga4-stg_ga4__event_user_engagement.html">stg_ga4__event_user_engagement</a></li><li><a href="model-model-ga4-stg_ga4__event_video_complete.html">stg_ga4__event_video_complete</a></li><li><a href="model-model-ga4-stg_ga4__event_video_progress.html">stg_ga4__event_video_progress</a></li><li><a href="model-model-ga4-stg_ga4__event_video_start.html">stg_ga4__event_video_start</a></li><li><a href="model-model-ga4-stg_ga4__event_view_search_results.html">stg_ga4__event_view_search_results</a></li><li><a href="model-model-ga4-stg_ga4__events.html">stg_ga4__events</a></li><li><a href="model-model-ga4-stg_ga4__page_conversions.html">stg_ga4__page_conversions</a></li><li><a href="model-model-ga4-stg_ga4__page_engaged_time.html">stg_ga4__page_engaged_time</a></li><li><a href="model-model-ga4-stg_ga4__session_conversions_daily.html">stg_ga4__session_conversions_daily</a></li><li><a href="model-model-ga4-stg_ga4__sessions_traffic_sources_daily.html">stg_ga4__sessions_traffic_sources_daily</a></li><li><a href="model-model-ga4-stg_ga4__sessions_traffic_sources_last_non_direct_daily.html">stg_ga4__sessions_traffic_sources_last_non_direct_daily</a></li><li><a href="model-model-ga4-stg_ga4__user_id_mapping.html">stg_ga4__user_id_mapping</a></li><li><a href="model-model-ga4-stg_ga4__user_properties.html">stg_ga4__user_properties</a></li><li><a href="model-model-newsroom_analytics-fct_newsroom__articles_daily.html">fct_newsroom__articles_daily</a></li><li><a href="model-model-newsroom_analytics-fct_newsroom__articles_daily_by_reader_type.html">fct_newsroom__articles_daily_by_reader_type</a></li><li><a href="model-model-newsroom_analytics-fct_newsroom__paywall_daily.html">fct_newsroom__paywall_daily</a></li><li><a href="model-model-newsroom_analytics-fct_newsroom__paywall_sessions_daily.html">fct_newsroom__paywall_sessions_daily</a></li><li><a href="model-model-newsroom_analytics-fct_newsroom__subscription_last_touch.html">fct_newsroom__subscription_last_touch</a></li><li><a href="model-model-newsroom_analytics-fct_newsroom__traffic_sources_daily.html">fct_newsroom__traffic_sources_daily</a></li><li><a href="model-model-newsroom_analytics-stg_newsroom__event_bookmark.html">stg_newsroom__event_bookmark</a></li><li><a href="model-model-newsroom_analytics-stg_newsroom__event_comment.html">stg_newsroom__event_comment</a></li><li><a href="model-model-newsroom_analytics-stg_newsroom__event_newsletter_signup.html">stg_newsroom__event_newsletter_signup</a></li><li><a href="model-model-newsroom_analytics-stg_newsroom__event_paywall_click.html">stg_newsroom__event_paywall_click</a></li><li><a href="model-model-newsroom_analytics-stg_newsroom__event_paywall_impression.html">stg_newsroom__event_paywall_impression</a></li></ul><h2>Compiled SQL</h2><pre class="code">{#-
+    Base events model — Postgres port of the upstream BigQuery model.
+
+    Upstream (BQ): materialized as an incremental, date-partitioned table because
+    BigQuery wildcard scans over events_* shards are expensive; the model also
+    dedupes with qualify row_number() over the event identity tuple.
+
+    Port (PG): materialized as a VIEW. On Postgres the export already lands in a
+    single natively-partitioned table (events_YYYYMMDD partitions), which gives
+    us the partition management the BQ base model exists for — and Neon&#x27;s storage
+    budget makes a full flattened copy of the events table a luxury we don&#x27;t
+    need. The dedup logic is identical: row_number() = 1 over the upstream
+    identity tuple (event_date, stream, client, session, name, timestamp, sorted
+    event_params payload). The GA4 late-arrival behaviour (3-day reprocess
+    window) is implemented by the incremental *_daily mart models.
+-#}
+{{ config(materialized = &#x27;view&#x27;) }}
+
+with source as (
+    select
+        {{ ga4.base_select_source() }}
+    from {{ source(&#x27;ga4&#x27;, &#x27;events&#x27;) }}
+    where event_date &gt;= &#x27;{{ var(&#x27;start_date&#x27;) }}&#x27;
+),
+renamed as (
+    select
+        {{ ga4.base_select_renamed() }}
+    from source
+),
+ranked as (
+    select
+        *
+        , row_number() over (
+            partition by
+                event_date_dt
+                , stream_id
+                , user_pseudo_id
+                , session_id
+                , event_name
+                , event_timestamp
+                , (select jsonb_agg(ep order by ep-&gt;&gt;&#x27;key&#x27;)
+                   from jsonb_array_elements(event_params) ep)
+        ) as rn
+    from renamed
+)
+
+select
+    event_date_dt, event_timestamp, event_name, event_params,
+    event_previous_timestamp, event_value_in_usd, event_bundle_sequence_id,
+    event_server_timestamp_offset, batch_event_index, batch_ordering_id,
+    batch_page_id, is_active_user, user_id, user_pseudo_id,
+    privacy_info_analytics_storage, privacy_info_ads_storage, privacy_info_uses_transient_token,
+    user_properties, user_first_touch_timestamp, user_ltv_revenue, user_ltv_currency,
+    device_category, device_mobile_brand_name, device_mobile_model_name,
+    device_mobile_marketing_name, device_mobile_os_hardware_model,
+    device_operating_system, device_operating_system_version, device_vendor_id,
+    device_advertising_id, device_language, device_is_limited_ad_tracking,
+    device_time_zone_offset_seconds, device_browser, device_browser_version,
+    device_web_info_browser, device_web_info_browser_version, device_web_info_hostname,
+    geo_continent, geo_country, geo_region, geo_city, geo_sub_continent, geo_metro,
+    app_info_id, app_info_version, app_info_install_source, app_info_firebase_app_id,
+    user_campaign, user_medium, user_source,
+    collected_traffic_source_manual_campaign_id, collected_traffic_source_manual_campaign_name,
+    collected_traffic_source_manual_source, collected_traffic_source_manual_medium,
+    collected_traffic_source_manual_term, collected_traffic_source_manual_content,
+    collected_traffic_source_manual_source_platform, collected_traffic_source_manual_creative_format,
+    collected_traffic_source_manual_marketing_tactic, collected_traffic_source_gclid,
+    collected_traffic_source_dclid, collected_traffic_source_srsltid,
+    stream_id, platform, ecommerce, items, item_params, property_id,
+    session_id, page_location, session_number, session_engaged,
+    engagement_time_msec, page_title, page_referrer,
+    event_source, event_medium, event_campaign, event_content, event_term,
+    is_page_view, is_purchase
+from ranked
+where rn = 1</pre>
+<footer class="small" style="margin-top:40px">Generated 2026-12-29 · regenerate with <code>python3 scripts/generate_docs_site.py</code> · <a href="https://github.com/chaos87/newsroom-analytics-demo">repo</a></footer>
+</main>
+<script>
+function filterPage(q){q=q.toLowerCase();document.querySelectorAll('[data-search]').forEach(el=>{
+  const t=(el.dataset.search||el.textContent).toLowerCase();
+  el.style.display=!q||t.includes(q)?'':'none';});}
+</script></body></html>
