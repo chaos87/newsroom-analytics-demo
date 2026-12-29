@@ -176,6 +176,9 @@ th{background:var(--panel);color:var(--dim);font-weight:600}
 .t-stg{background:#12325a;color:#79b8ff}.t-mart{background:#133d24;color:#3fb950}.t-cube{background:#3b2464;color:#bc8cff}.t-src{background:#4a3305;color:#d29922}.t-dash{background:#4a1020;color:#ff7b9c}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.grid li,.card li{break-inside:avoid;word-break:break-all}
+ul.linklist{columns:2;list-style:none;padding-left:0}
+ul.linklist li{break-inside:avoid;margin:3px 0;word-break:break-all}
 .small{font-size:12px;color:var(--dim)}
 svg #wrap text{font:11px sans-serif}
 .legend span{margin-right:14px;font-size:12px}
@@ -420,7 +423,7 @@ def build():
         ("Cubes", sorted(c["name"] for c in cubes), lambda u: "cube-" + u + ".html"),
         ("Dashboard pages", DASH_PAGES, lambda u: "dash-" + u + ".html"),
     ]:
-        b.append(f'<div class="card" data-search="{esc(label)}"><h3>{esc(label)} <span class="small">({len(items)})</span></h3><ul style="columns:2">' +
+        b.append(f'<div class="card" data-search="{esc(label)}"><h3>{esc(label)} <span class="small">({len(items)})</span></h3><ul class="linklist">' +
                  "".join(f'<li><a href="{href_fn(i)}">{esc(node_label(i))}</a></li>' for i in items) + "</ul></div>")
     b.append("</div>")
     # full lineage graph
