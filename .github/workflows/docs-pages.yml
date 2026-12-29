@@ -1,7 +1,8 @@
 name: Deploy docs site to GitHub Pages
 on:
   push:
-    branches: [docs-site]
+    branches: [main, docs-site]
+  workflow_dispatch:
 permissions:
   contents: read
   pages: write
